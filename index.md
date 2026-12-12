@@ -6,6 +6,15 @@ description: Discover PlebCircle, a WhatsApp community connecting people through
 
 {% include dashboard.html %}
 
+<div class="pw-home">
+<section class="pw-section" aria-labelledby="plebcircle-categories">
+  <div class="pw-section-head"><div><p class="pw-eyebrow">Explore the community.</p><h2 id="plebcircle-categories">Find your place in PlebCircle.</h2></div></div>
+  <p class="pw-section-intro">Explore the seven community areas that organise membership, groups, getting started, guidelines, activities, collaboration and announcements.</p>
+  {% include project-category-index.html section_slug="community" %}
+</section>
+</div>
+
+
 ----
 
 <!-- PLEBVOX:START -->
