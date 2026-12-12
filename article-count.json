@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /article-count.json
+---
+{"count": {{ site.posts.size }}}
