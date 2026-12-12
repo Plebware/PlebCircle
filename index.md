@@ -342,3 +342,5 @@ We look forward to meeting you.
 **PlebCircle — different interests, shared humanity, one community.**
 
 <!-- PLEBVOX:END -->
+
+<!-- Refresh archive cards after shared heading-wrap and grid update. -->
