@@ -1,5 +1,11 @@
+title: "PlebCircle"
+short_title: "PlebCircle"
+description: "PlebCircle is the people and community environment for connection, participation, learning, shared interests and constructive conversation."
 baseurl: "/PlebCircle"
 url: "https://plebware.github.io"
+project_section_slug: "community"
+project_section_name: "PlebCircle"
+project_theme: "plebcircle"
 
 plugins:
   - jekyll-remote-theme
